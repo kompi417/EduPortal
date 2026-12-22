@@ -14,5 +14,5 @@
  * ============================================================================
  */
 window.EDUPORTAL_CONFIG = {
-  GAS_URL: 'https://script.google.com/macros/s/GANTI_DENGAN_ID_DEPLOYMENT/exec'
+  GAS_URL: 'https://script.google.com/macros/s/AKfycbyv1FNcJQndKSc2g2VKeNgN6DTuZ_X55mDvAt_RGakgJmHdQnwSMFUxtSA5IcYFDBtQ/exec'
 };
