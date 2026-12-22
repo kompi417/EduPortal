@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPortal — Platform Pembelajaran Tutorial & Sertifikasi</title>
+  <meta name="description" content="Pelajari keterampilan baru melalui video tutorial terstruktur, file pendukung, catatan pribadi, dan sertifikat kelulusan resmi PDF. Sekali bayar, akses seumur hidup per modul." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Ikon, Grafik, Ekspor Excel/PDF, & QR Verifikasi -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+</head>
+<body>
+  <!-- Root SPA Container -->
+  <div id="app">
+    <!-- Loading awal yang ringan & instan -->
+    <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F4F7FC;font-family:'Plus Jakarta Sans',sans-serif;color:#155EEF;">
+      <div style="text-align:center;">
+        <div style="width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#0A46C2,#1E6BF1);display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:20px;box-shadow:0 8px 24px rgba(21,94,239,.25);margin-bottom:12px;">E</div>
+        <div style="font-size:15px;font-weight:700;color:#0F172A;">Memuat EduPortal...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Modal Container -->
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+
+  <!-- Skrip Modular Frontend (Hanya config.js yang berisi GAS_URL — Aturan R11) -->
+  <script src="js/config.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
